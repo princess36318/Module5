@@ -1,0 +1,23 @@
+package lab5.Builder;
+
+public class ComputerDirector {
+    private IComputerBuilder builder;
+
+    public ComputerDirector(IComputerBuilder builder) {
+        this.builder = builder;
+    }
+
+    public void constructComputer() {
+        builder.setCPU();
+        builder.setRAM();
+        builder.setStorage();
+        builder.setGPU();
+        builder.setOS();
+        builder.setPowerSupply();
+    }
+
+    public Computer getComputer() {
+        return builder.getComputer();
+    }
+}
+
